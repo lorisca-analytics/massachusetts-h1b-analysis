@@ -6,7 +6,7 @@
 
 🎥 **[H-1B Massachusetts FY2020-2024 Analysis](https://www.youtube.com/watch?v=SEite--Lkh4)** — a 10-minute walkthrough of the code and every judgment call in it.
 
-I'm an international job seeker on an F-1 visa. Finding the right role isn't the whole job search — I also need an employer who'll go the full distance: OPT → STEM OPT → H-1B. So I read five years of public H-1B filing data (FY2020–2024, Massachusetts) and asked a strategic question: do the general-business roles I'd apply to (HR, talent, consulting, project management, operations) get sponsored as often, and pay as well, as the data-and-analytics roles my visa plan leans on?
+I read five years of public H-1B filing data (FY2020–2024, Massachusetts) to answer one question: do general-business roles (HR, talent, consulting, project management, operations) get sponsored as often, and pay as well, as data-and-analytics roles?
 
 **The answer:** business roles — 13,672 certified filings, $105,000 median pay. Analytics roles — 14,035 filings, $104,000 median. A statistical check says those two medians are effectively the same. Moving toward the business roles isn't a pay cut. The catch: 0% of the business roles count as STEM, against 100% of the analytics roles — so the H-1B clock is tighter on the business side.
 
@@ -18,7 +18,7 @@ I'm an international job seeker on an F-1 visa. Finding the right role isn't the
 
 ## The story in STAR form
 
-**Situation.** An F-1 visa holder with a STEM-eligible analytics background, job hunting with a visa clock running. The question isn't just "who's hiring" — it's "who sponsors, repeatedly."
+**Situation.** Advice on which roles get sponsored is mostly anecdote. The question isn't just "who's hiring". It's "who sponsors, repeatedly."
 
 **Task.** Compare general-business roles against data-and-analytics roles on three things: sponsorship volume, pay, and STEM designation — using 137,866 Massachusetts filings (FY2020–2024) from the U.S. Dept. of Labor disclosure data.
 
